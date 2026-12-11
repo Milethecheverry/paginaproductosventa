@@ -1,0 +1,270 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f6fa;
+    color: #263238;
+}
+
+.navbar-tech {
+    background-color: #101827;
+    padding: 15px 0;
+    min-height: 75px;
+}
+
+.navbar-tech .navbar-brand {
+    color: #35c9f5;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar-tech .navbar-brand:hover {
+    color: white;
+}
+
+.navbar-tech .nav-link {
+    color: white;
+    font-size: 16px;
+    margin-left: 12px;
+    padding: 10px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.navbar-tech .nav-link:hover {
+    color: #35c9f5;
+    background-color: #26364d;
+}
+
+.navbar-tech .nav-link.active {
+    color: white;
+    background-color: #0879d1;
+}
+
+.navbar-tech .navbar-toggler {
+    border: 1px solid #35c9f5;
+}
+
+.navbar-tech .navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(53, 201, 245, 0.3);
+}
+
+
+.hero {
+    background: linear-gradient(120deg, #101827, #164e83);
+    color: white;
+    padding: 90px 20px;
+}
+
+.hero-etiqueta {
+    display: inline-block;
+    background-color: #0879d1;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.hero .btn {
+    font-weight: bold;
+    padding: 12px 25px;
+    border: none;
+}
+
+
+.section-title {
+    color: #101827;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+
+.carousel {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    height: 390px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(16, 24, 39, 0.75);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.carousel-caption h3 {
+    font-weight: bold;
+}
+
+
+.product-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+.product-card .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card .card-title {
+    color: #101827;
+    font-weight: bold;
+}
+
+.product-card .card-text {
+    color: #596575;
+    min-height: 72px;
+}
+
+.product-price {
+    color: #0879d1;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.product-card .btn-primary {
+    background-color: #0879d1;
+    border-color: #0879d1;
+}
+
+.product-card .btn-primary:hover {
+    background-color: #101827;
+    border-color: #101827;
+}
+
+
+.accordion {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.accordion-button {
+    font-weight: bold;
+    color: #101827;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #dff5ff;
+    color: #0879d1;
+    box-shadow: none;
+}
+
+
+.modal-header {
+    background-color: #101827;
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+
+.footer-tech {
+    background-color: #101827;
+    color: white;
+    padding: 45px 15px 25px;
+    margin-top: 60px;
+}
+
+.footer-tech h4 {
+    color: #35c9f5;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-tech p {
+    margin-bottom: 12px;
+}
+
+.footer-tech hr {
+    border-color: #526174;
+    margin-top: 25px;
+}
+
+.social-icons {
+    margin: 20px 0;
+}
+
+.social-icons a {
+    display: inline-block;
+    color: white;
+    font-size: 23px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #35c9f5;
+}
+
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .carousel-item img {
+        height: 250px;
+    }
+
+    .carousel-caption {
+        padding: 8px;
+    }
+
+    .carousel-caption h3 {
+        font-size: 18px;
+    }
+
+    .carousel-caption p {
+        font-size: 13px;
+        margin-bottom: 0;
+    }
+
+    .navbar-tech .nav-link {
+        margin-left: 0;
+    }
+}
